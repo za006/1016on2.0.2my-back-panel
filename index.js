@@ -1,3 +1,3 @@
-setInterval(() => {
-  console.log('Background worker running...');
-}, 60000);
+const http = require('http');
+const port = process.env.PORT || 8080;
+http.createServer((req, res) => res.end('OK')).listen(port);
